@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akash Yadav | Cloud Engineer Portfolio</title>
+<style>
+:root{
+--bg:#070b14;--card:#111827cc;--text:#eef2ff;--muted:#9ca3af;
+--accent:#38bdf8;--accent2:#22d3ee;--border:#243244;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+font-family:Segoe UI,Arial,sans-serif;
+background:radial-gradient(circle at top,#0f172a,#070b14 60%);
+color:var(--text);overflow-x:hidden;
+}
+nav{
+position:fixed;top:0;width:100%;display:flex;justify-content:space-between;
+padding:18px 8%;backdrop-filter:blur(12px);background:#09111fcc;border-bottom:1px solid #1f2937;z-index:999;
+}
+nav a{color:#fff;text-decoration:none;margin-left:22px}
+nav a:hover{color:var(--accent)}
+.hero{
+min-height:100vh;display:flex;align-items:center;justify-content:center;
+padding:120px 8% 60px;
+}
+.wrap{max-width:900px;display:block}
+.glass{
+background:var(--card);border:1px solid var(--border);
+backdrop-filter:blur(16px);border-radius:20px;padding:28px;
+box-shadow:0 0 40px rgba(0,180,255,.08);
+}
+h1{font-size:56px}
+h2{font-size:34px;color:var(--accent);margin-bottom:20px}
+.type{color:var(--accent2);font-size:26px;height:34px;margin:15px 0}
+p{color:var(--muted);line-height:1.7}
+.btn{
+display:inline-block;margin-top:24px;padding:12px 22px;border:1px solid var(--accent);
+color:white;text-decoration:none;border-radius:10px;transition:.3s
+}
+.btn:hover{background:var(--accent);color:#081018;box-shadow:0 0 20px var(--accent)}
+
+section{padding:80px 8%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{
+background:var(--card);border:1px solid var(--border);
+padding:22px;border-radius:18px;transition:.3s
+}
+.card:hover{transform:translateY(-8px);border-color:var(--accent)}
+.tag{
+display:inline-block;padding:8px 14px;margin:6px;
+background:#0f172a;border:1px solid #334155;border-radius:30px
+}
+footer{text-align:center;padding:35px;color:#94a3b8}
+@media(max-width:900px){
+.wrap{grid-template-columns:1fr}
+h1{font-size:42px}
+nav{padding:15px 5%}
+nav div:last-child{display:none}
+}
+.stars,.stars:after{
+content:"";position:fixed;inset:0;pointer-events:none;
+background-image:radial-gradient(#ffffff55 1px,transparent 1px);
+background-size:60px 60px;animation:move 70s linear infinite;
+}
+.stars:after{background-size:90px 90px;opacity:.5}
+@keyframes move{from{transform:translateY(0)}to{transform:translateY(800px)}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<nav>
+<div><strong>AKASH YADAV</strong></div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="wrap">
+<div class="glass">
+<h1>Akash Yadav</h1>
+<div class="type" id="typing"></div>
+<p>Passionate AWS Cloud & DevOps enthusiast with an Internet of Things background. I enjoy building cloud infrastructure, Linux servers, automation projects and innovative embedded systems.</p>
+<a class="btn" href="#projects">View Projects</a>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="glass">
+<p>I am currently working as an ATL Instructor while preparing for a career in Cloud Engineering. I have hands-on experience with AWS EC2, Linux, Apache HTTP Server, Git/GitHub, networking fundamentals and IoT development using Arduino and ESP32.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="glass">
+<span class="tag">AWS EC2</span>
+<span class="tag">Linux</span>
+<span class="tag">Apache HTTPD</span>
+<span class="tag">Git & GitHub</span>
+<span class="tag">HTML/CSS</span>
+<span class="tag">JavaScript</span>
+<span class="tag">Python</span>
+<span class="tag">Networking</span>
+<span class="tag">Arduino</span>
+<span class="tag">ESP32</span>
+<span class="tag">IoT</span>
+<span class="tag">Docker (Learning)</span>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card">
+<h3>ATL Instructor</h3>
+<p>PM Shri Kendriya Vidyalaya CMM, Jabalpur</p>
+<p>Teaching robotics, electronics, Arduino programming and mentoring innovation projects.</p>
+</div>
+<div class="card">
+<h3>STEM Mentor</h3>
+<p>FIZ Robotic Solutions</p>
+<p>Conducted robotics and IoT workshops while guiding students through practical engineering projects.</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Featured Projects</h2>
+<div class="grid">
+<div class="card"><h3>AWS Apache Web Server</h3><p>Hosted a portfolio website on AWS EC2 using Apache HTTP Server, Linux and GitHub deployment.</p></div>
+<div class="card"><h3>LPG Gas Leakage Detection</h3><p>Arduino-based automatic gas leakage detection with MQ2 sensor, servo motor and exhaust fan.</p></div>
+<div class="card"><h3>Alcohol Detection Engine Lock</h3><p>Vehicle safety project using Arduino Nano, MQ3 sensor and relay control.</p></div>
+<div class="card"><h3>Web Based Place Finder</h3><p>Django + GeoDjango + Folium mapping application.</p></div>
+<div class="card"><h3>React Currency Converter</h3><p>Responsive currency converter using React and API integration.</p></div>
+<div class="card"><h3>Smart Parking System</h3><p>RFID and ultrasonic sensor-based parking automation.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="glass">
+<p><strong>Name:</strong> Akash Yadav</p>
+<p><strong>Location:</strong> Jabalpur, Madhya Pradesh</p>
+<p><strong>Email:</strong> your-email@example.com</p>
+<p><strong>GitHub:</strong> github.com/yourusername</p>
+<p><strong>LinkedIn:</strong> linkedin.com/in/yourusername</p>
+</div>
+</section>
+
+<footer>
+Designed & Built by Akash Yadav • Dark Cloud Portfolio
+</footer>
+
+<script>
+const words=["AWS Cloud Engineer","DevOps Enthusiast","Linux Administrator","IoT Engineer"];
+let w=0,c=0,del=false;
+const t=document.getElementById("typing");
+setInterval(()=>{
+let word=words[w];
+if(!del){c++; if(c===word.length+1){del=true;setTimeout(()=>{},500)}}
+else{c--; if(c===0){del=false;w=(w+1)%words.length}}
+t.textContent=word.substring(0,c);
+},120);
+</script>
+</body>
+</html>
